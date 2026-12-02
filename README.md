@@ -1,0 +1,31 @@
+
+# Christopher's Personal Portfolio
+
+## About the Project
+This is my first personal portfolio website, created as part of the OJP Software Development programme.
+
+## Live Website
+https://b-cord.github.io/my-intro/
+
+## Technologies Used
+- HTML5
+- CSS3
+- Git and GitHub
+- GitHub Pages
+
+## What I Learned
+- How to structure a webpage using HTML.
+- How to style webpages using CSS.
+- How to create and manage files on GitHub.
+- How to publish a website using GitHub Pages.
+- How responsive design helps mobile users.
+
+## Lighthouse Scores
+To be completed after running a Lighthouse audit.
+
+## Screenshot
+Add a screenshot of the published website here.
+
+## Reflection
+
+I joined the OJP Software Development programme because I want to develop practical technology skills and understand how websites and applications are created. I am particularly interested in building digital solutions that can support education and agriculture. During this programme, I hope to learn HTML, CSS, JavaScript and other important software development tools. My goal is to become confident enough to build useful projects independently. One difficulty I initially worried about was understanding programming logic and correcting errors in my code. However, I am learning that software development requires patience, practice and problem-solving. Creating my first personal portfolio website has helped me understand the relationship between HTML and CSS. I look forward to improving my skills and building more projects.
