@@ -21,7 +21,12 @@ https://b-cord.github.io/my-intro/
 - How responsive design helps mobile users.
 
 ## Lighthouse Scores
-To be completed after running a Lighthouse audit.
+Mobile Lighthouse Results:
+
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 100
+- SEO: 100
 
 ## Screenshot
 Add a screenshot of the published website here.
