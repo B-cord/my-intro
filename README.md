@@ -29,3 +29,6 @@ Add a screenshot of the published website here.
 ## Reflection
 
 I joined the OJP Software Development programme because I want to develop practical technology skills and understand how websites and applications are created. I am particularly interested in building digital solutions that can support education and agriculture. During this programme, I hope to learn HTML, CSS, JavaScript and other important software development tools. My goal is to become confident enough to build useful projects independently. One difficulty I initially worried about was understanding programming logic and correcting errors in my code. However, I am learning that software development requires patience, practice and problem-solving. Creating my first personal portfolio website has helped me understand the relationship between HTML and CSS. I look forward to improving my skills and building more projects.
+## Website Screenshot
+
+![Christopher's Portfolio](website-screenshot.jpg)
