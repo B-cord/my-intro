@@ -29,7 +29,7 @@ Mobile Lighthouse Results:
 - SEO: 100
 
 ## Screenshot
-Add a screenshot of the published website here.
+![Christopher's Portfolio](Screenshot_20261202-125302_Chrome%20(1).jpg)
 
 ## Reflection
 
