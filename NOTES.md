@@ -6,9 +6,9 @@ When I type a URL into a browser, the browser first checks the address and looks
 
 ## A2. What are the roles of HTML, CSS and JavaScript?
 
-- HTML provides the structure and content of a webpage. For example, headings, paragraphs, images and links.
-- CSS controls the appearance of a webpage, including colours, fonts, spacing and layout.
-- JavaScript adds interactivity, such as buttons, menus and form validation.
+- HTML provides the structure of a webpage. In my portfolio, I used an h1 heading to display "Welcome to My Website".
+- CSS controls the appearance of a webpage. In my portfolio, I used CSS to style my profile picture, background colours and layout.
+- JavaScript adds interactivity to websites. For example, YouTube uses JavaScript to help users play and pause videos.
 
 ## A3. Explain these HTTP status codes.
 
