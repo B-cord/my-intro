@@ -1,5 +1,8 @@
 
 # Christopher's Personal Portfolio
+**Name:** Ugwu Chinedu Christopher
+
+An aspiring software developer passionate about building digital solutions to solve human problems.
 
 ## About the Project
 This is my first personal portfolio website, created as part of the OJP Software Development programme.
